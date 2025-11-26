@@ -1,0 +1,144 @@
+.dashboard {
+  padding: 20px;
+  font-family: 'Courier New', monospace;
+  background-color: #0d1117;
+  color: #c9d1d9;
+  min-height: 100vh;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid #30363d;
+  padding-bottom: 15px;
+  margin-bottom: 20px;
+}
+
+.status-connected { color: #3fb950; }
+.status-running { color: #3fb950; }
+.status-disconnected { color: #f85149; }
+.status-error { color: #f85149; }
+
+.control-panel {
+  margin-bottom: 20px;
+}
+
+.control-panel button {
+  background: #238636;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin-right: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.control-panel button:disabled {
+  background: #484f58;
+  cursor: not-allowed;
+}
+
+.clients-section, .command-section, .output-section {
+  background: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 6px;
+  padding: 15px;
+  margin-bottom: 20px;
+}
+
+.clients-list {
+  display: grid;
+  gap: 10px;
+}
+
+.client-card {
+  background: #0d1117;
+  border: 1px solid #30363d;
+  border-radius: 6px;
+  padding: 10px;
+  cursor: pointer;
+  transition: border-color 0.2s;
+}
+
+.client-card:hover {
+  border-color: #58a6ff;
+}
+
+.client-card.selected {
+  border-color: #3fb950;
+  background: #13233a;
+}
+
+.client-id {
+  font-weight: bold;
+  color: #58a6ff;
+}
+
+.client-info {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9em;
+  color: #8b949e;
+}
+
+.command-input {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.command-input select,
+.command-input input {
+  flex: 1;
+  background: #0d1117;
+  border: 1px solid #30363d;
+  color: #c9d1d9;
+  padding: 8px 12px;
+  border-radius: 6px;
+}
+
+.command-input button {
+  background: #238636;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.command-input button:disabled {
+  background: #484f58;
+  cursor: not-allowed;
+}
+
+.output-console {
+  background: #0d1117;
+  border: 1px solid #30363d;
+  border-radius: 6px;
+  padding: 15px;
+  height: 300px;
+  overflow-y: auto;
+  font-family: 'Courier New', monospace;
+  font-size: 0.9em;
+}
+
+.output-line {
+  margin-bottom: 5px;
+}
+
+.timestamp {
+  color: #8b949e;
+  margin-right: 10px;
+}
+
+.message {
+  color: #c9d1d9;
+}
+
+.no-clients {
+  text-align: center;
+  color: #8b949e;
+  font-style: italic;
+  padding: 20px;
+}

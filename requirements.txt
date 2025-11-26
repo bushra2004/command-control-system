@@ -1,0 +1,11 @@
+# No external dependencies for basic version
+# Add these for advanced features:
+
+# For screenshot functionality:
+# pillow
+
+# For keylogger functionality:  
+# pynput
+
+# For encryption:
+# cryptography
